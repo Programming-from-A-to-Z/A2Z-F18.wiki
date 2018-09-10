@@ -24,5 +24,4 @@
 
 ## Add your name / link to your assignment below
 * Dan -- [word reverser](https://editor.p5js.org/icm/sketches/HJjX09pwQ) - this is the example I made in class that reverse the order of words in an array.
-* 
-*
+* Chelsea  --[superCoUnT](http://cc5847.itp.io:5001/) -Since they cancelled Automatic Video this semester, I thought why not make my own version superCut. To see which word Dan used the most, simply copy & paste a youtube video (I'm using coding challenge#75 https://www.youtube.com/watch?v=RPz75gcHj18 you can choose your own favorite), click the button and give it 5 seconds! 
