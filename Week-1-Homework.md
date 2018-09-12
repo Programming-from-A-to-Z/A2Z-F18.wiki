@@ -29,3 +29,4 @@
 * Joohyun -- [Variation on Barack Obama’s 2009 Nobel Peace Prize Speech](https://byjoohyunpark.github.io/a2z/week1/) - A variation on Obama's 2009 Nobel Peace Prize speech reorganized with randomly selected words from the original text. 
 * James --[DLT](https://pondjames007.github.io/A2Z/hw1_txtManipulation/index.html) - What would it be to remove the most frequently appeared letter?
 * Shawn --[cut the words out](https://xiaoma.space/a2z/week1/) -Implemented the cut out method.
+* Itay --[Explore interesting word contrasts and their meaning] (https://a2zweek01.herokuapp.com/)
