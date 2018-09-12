@@ -33,3 +33,4 @@
 * Yuhao --[Speech without vowels] (https://yuhaokosteven.github.io/a2z_speechWithoutVowels/)
 * Amena -- [The N+7 procedure used on a Quranic excerpt about gender equality, and the passage got funnier at each iteration] (https://amena91.github.io/atoz1/)
 * Yeonhee -- [Keyword-based Caesar Cipher](http://yhl438.itp.io:8080/01_cipher.html)
+* Ella --[Diastic Name] (https://ellacyt.github.io/DiasticName/#)
