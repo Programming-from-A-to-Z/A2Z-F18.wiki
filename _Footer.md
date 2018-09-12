@@ -1,0 +1,1 @@
+Amena -- (https://amena91.github.io/atoz1/) -- Used the N+7 procedure up to N+3 on a Quranic excerpt about gender equality; and things got funnier at each iteration.
