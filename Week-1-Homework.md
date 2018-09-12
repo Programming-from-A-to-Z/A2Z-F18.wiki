@@ -38,3 +38,4 @@
 * Zahra -- [Reverse](https://zarak5.github.io/a-to-z-1/)
 * Jenna -- [Future-soothing, markov-generated fortunes](https://xujenna.github.io/a2z/wk1/index.html)
 * Hadar -- [Charles Bukowski](http://itp.hadarbentzur.com/a2z)
+* Ilana -- [How to make a Dada.io poem](hhttps://ilanabonder.github.io/dada.io/index.html)
