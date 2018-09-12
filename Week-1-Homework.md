@@ -36,3 +36,4 @@
 * Ella -- [Diastic Name](https://ellacyt.github.io/DiasticName/#) - Generates random personalities of your name!
 * Assel -- [What is life?](https://xoxoaseka.github.io)
 * Zahra -- [Reverse](https://zarak5.github.io/a-to-z-1/)
+* Jenna -- [Future-soothing, markov-generated fortunes](https://xujenna.github.io/a2z/wk1/index.html)
