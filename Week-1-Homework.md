@@ -31,3 +31,4 @@
 * Shawn --[cut the words out](https://xiaoma.space/a2z/week1/) -Implemented the cut out method.
 * Itay --[Explore interesting word contrasts and their meaning] (https://a2zweek01.herokuapp.com/)
 * Yuhao --[Speech without vowels] (https://yuhaokosteven.github.io/a2z_speechWithoutVowels/)
+* Amena -- [The N+7 procedure used on a Quranic excerpt about gender equality, and the passage got funnier at each iteration] (https://amena91.github.io/atoz1/)
