@@ -30,4 +30,4 @@
 * James --[DLT](https://pondjames007.github.io/A2Z/hw1_txtManipulation/index.html) - What would it be to remove the most frequently appeared letter?
 * Shawn --[cut the words out](https://xiaoma.space/a2z/week1/) -Implemented the cut out method.
 * Itay --[Explore interesting word contrasts and their meaning] (https://a2zweek01.herokuapp.com/)
-* Yuhao --[Speech without vowels] (https://yuhaokosteven.github.io/a2z_hw1/)
+* Yuhao --[Speech without vowels] (https://yuhaokosteven.github.io/a2z_speechWithoutVowels/)
