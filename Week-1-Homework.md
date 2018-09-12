@@ -26,6 +26,6 @@
 * Dan -- [word reverser](https://editor.p5js.org/icm/sketches/HJjX09pwQ) - this is the example I made in class that reverse the order of words in an array.
 * Chelsea  --[superCoUnT](http://cc5847.itp.io:5001/) -Since they cancelled Automatic Video this semester, I thought why not make my own version superCut. To see which word Dan used the most, simply copy & paste a youtube video (I'm using [coding challenge#75](https://www.youtube.com/watch?v=RPz75gcHj18) you can choose your own favorite), click the button and give it 5 seconds! 
 * Mengzhen -- [word order](http://mx536.itp.io:1000/) - The example Dan did in class made me think about the word order in different languages. So I made a machine which can (manually) compare the differences between English word order and Mandarin word order.
-* Joohyun -- [Variation on Barack Obama’s 2009 Nobel Peace Prize Speech](https://byjoohyunpark.github.io/a2z/week1/) - A variation on Obama's 2009 Nobel Peace Prize speech reorganized with randomly selected word from the original text. 
+* Joohyun -- [Variation on Barack Obama’s 2009 Nobel Peace Prize Speech](https://byjoohyunpark.github.io/a2z/week1/) - A variation on Obama's 2009 Nobel Peace Prize speech reorganized with randomly selected words from the original text. 
 * James --[DLT](https://pondjames007.github.io/A2Z/hw1_txtManipulation/index.html) - What would it be to remove the most frequently appeared letter?
 * Shawn --[cut the words out](https://xiaoma.space/a2z/week1/) -Implemented the cut out method.
