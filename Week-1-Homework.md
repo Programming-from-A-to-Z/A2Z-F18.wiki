@@ -28,3 +28,4 @@
 * Mengzhen -- [word order](http://mx536.itp.io:1000/) - The example Dan did in class made me think about the word order in different languages. So I made a machine which can (manually) compare the differences between English word order and Mandarin word order.
 * Joohyun -- [Variation on Barack Obama’s 2009 Nobel Peace Prize Speech](https://byjoohyunpark.github.io/a2z/week1/) - A variation on Obama's 2009 Nobel Peace Prize speech reorganized with randomly selected word from the original text. 
 * James --[DLT](https://pondjames007.github.io/A2Z/hw1_txtManipulation/index.html) - What would it be to remove the most frequently appeared letter?
+* Shawn --[cut the words out](https://xiaoma.space/a2z/week1/) -Implemented the cut out method.
