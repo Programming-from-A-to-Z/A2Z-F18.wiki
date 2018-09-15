@@ -1,18 +1,25 @@
 ## Assignment
-1. Create a text processing machine as a single page app and/or design an exercise around regular expressions. Some ideas are:
-    * Chop up a text into words using `split()` and rebuild the text as separate `<span>` elements that you can interact with individually.  [Here is example code](https://github.com/shiffman/A2Z-F17/tree/master/inclass/week2/word-interact-youtube) from [this video](https://www.youtube.com/watch?v=AKuW48WeNMA).
-    * Create a programmatic version of the algorithm you invented in class and/or for week 1 homework.
-    * Analyze the statistical properties of a text like in the [Flesch Index example](https://shiffman.github.io/A2Z-F18/week1-strings/09_flesch). 
-    * Create a mad libs generator.
-    * Create a "word replacer" (all male pronouns with female, all fruits with vegetables, etc.)
-    * Taking inspiration from the [Pirate Translator](http://postlikeapirate.com/), re-imagine a text using `replace()`.
-    * Investigate [RitaJS](https://github.com/dhowe/RiTaJS) to see what kinds of metadata you can glean from a string.  Here is [a quick and dirty example](https://shiffman.github.io/A2Z-F18/week2-regex/09_rita_sentence/) that shows you how to get parts of speech tags for words.
-2. In preparation for next week, add a link to an API or some data source (even just data that appears in raw form on a web page) that interests you. I'll use this list to prepare examples for next week.
 
-## Questions?
-* add your question here
+Design an exercise around regular expressions and/or an nlp library (like RiTa or Compromise). Here are some ideas if you are feeling stuck! (To be clear, just do **one** thing, and no code is ok too!)
+
+### Regular Expressions
+* Experiment with using Regular Expressions in a text editor. What new powers does this unlock in your workflow? Write up a post documenting your experiments.
+* Play an online Regular Expressions game. Write up a post documenting your experience.
+  * [Regex Golf](https://alf.nu/RegexGolf) 
+  * [Regular Expression Crossword](https://regexcrossword.com/)
+
+### Regular Expressions in JavaScript
+* Chop up a text into words using `split()` and rebuild the text as separate `<span>` elements that you can interact with individually.  [Here is example code](https://github.com/shiffman/A2Z-F17/tree/master/inclass/week2/word-interact-youtube) from [this video](https://www.youtube.com/watch?v=AKuW48WeNMA).
+* Create a programmatic version of the algorithm you invented in class and/or for week 1 homework.
+* Use Regular Expressions to augment the [Flesch Index example](https://shiffman.github.io/A2Z-F18/week1-strings/09_flesch). 
+* Create a mad libs generator.
+* Create a "word replacer" (all male pronouns with female, all fruits with vegetables, etc.)
+
+### RiTa
+Investigate [RitaJS](https://github.com/dhowe/RiTaJS) to see what kinds of metadata you can glean from a string.  [Here are a few examples](https://github.com/shiffman/A2Z-F18/tree/master/week2-rita) to get your started.
 
 ## Data Source / APIs?
+In preparation for next week, add a link to an API or some data source (even just data that appears in raw form on a web page) that interests you. I'll use this list to prepare examples for next week.
 * add your API / data source here
 
 ## Add your name / link to your assignment below
