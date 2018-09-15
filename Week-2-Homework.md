@@ -1,6 +1,6 @@
 ## Assignment
 
-Design an exercise around regular expressions and/or an nlp library (like RiTa or Compromise). Here are some ideas if you are feeling stuck! (To be clear, just do **one** thing, and no code is ok too!)
+Design an exercise around regular expressions and/or an nlp library (like RiTa or Compromise). Here are some ideas if you are feeling stuck! (To be clear, just do **one** thing, and writing code is not required for this assignment!)
 
 ### Regular Expressions
 * Experiment with using Regular Expressions in a text editor. What new powers does this unlock in your workflow? Write up a post documenting your experiments.
