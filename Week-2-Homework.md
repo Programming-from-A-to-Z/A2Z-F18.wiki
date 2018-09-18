@@ -21,5 +21,6 @@ Investigate [RitaJS](https://github.com/dhowe/RiTaJS) to see what kinds of metad
 ## Data Source / APIs?
 In preparation for next week, add a link to an API or some data source (even just data that appears in raw form on a web page) that interests you. I'll use this list to prepare examples for next week.
 * add your API / data source here
+from Assel: Wolfram alpha offers a range of [api](https://products.wolframalpha.com/api/). For example, [conversational api](http://products.wolframalpha.com/conversational-api/documentation/). Documentation is available [here](http://products.wolframalpha.com/docs/WolframAlpha-API-Reference.pdf)
 
 ## Add your name / link to your assignment below
