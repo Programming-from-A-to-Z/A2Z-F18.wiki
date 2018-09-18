@@ -23,6 +23,9 @@ In preparation for next week, add a link to an API or some data source (even jus
 * add your API / data source here
 * from Assel: Wolfram alpha offers a range of [api](https://products.wolframalpha.com/api/). For example, [conversational api](http://products.wolframalpha.com/conversational-api/documentation/). Documentation is available [here](http://products.wolframalpha.com/docs/WolframAlpha-API-Reference.pdf)
 
+*From Itay: Yad Vashem Holocaust [database](https://yvng.yadvashem.org/index.html?language=en&s_lastName=kaganovic&s_firstName=&s_place=&s_dateOfBirth=&s_inTransport=)
+
+
 ## Add your name / link to your assignment below
 * Name - [Project Name](url)
 * 
