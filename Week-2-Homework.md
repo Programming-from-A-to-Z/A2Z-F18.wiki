@@ -23,7 +23,7 @@ In preparation for next week, add a link to an API or some data source (even jus
 * add your API / data source here
 * from Assel: Wolfram alpha offers a range of [api](https://products.wolframalpha.com/api/). For example, [conversational api](http://products.wolframalpha.com/conversational-api/documentation/). Documentation is available [here](http://products.wolframalpha.com/docs/WolframAlpha-API-Reference.pdf)
 
-* From Itay: Yad Vashem Holocaust [database](https://yvng.yadvashem.org/index.html?language=en&s_lastName=kaganovic&s_firstName=&s_place=&s_dateOfBirth=&s_inTransport=)
+* From Itay: Yad Vashem Holocaust [database](https://yvng.yadvashem.org/index.html?language=en&s_lastName=kaganovic&s_firstName=&s_place=&s_dateOfBirth=&s_inTransport=).
 [Yad Labanim](http://www.izkor.gov.il/search/life-story/%D7%9B%D7%9C%20%D7%97%D7%9C%D7%9C%D7%99%20%D7%9E%D7%A2%D7%A8%D7%9B%D7%95%D7%AA%20%D7%99%D7%A9%D7%A8%D7%90%D7%9C/predefined/d) is an Israeli volunteer organization dedicated to commemorating the fallen of israel soldiers and Israeli bereaved families.
 
 ## Add your name / link to your assignment below
