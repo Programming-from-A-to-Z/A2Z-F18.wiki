@@ -44,4 +44,5 @@ In preparation for next week, add a link to an API or some data source (even jus
 * Yeonhee - [Another Story](http://yhl438.itp.io:8080/02_another_story.html)
 * Ella - [Ice Dream](https://ellacyt.github.io/ProgrammingAtoZ/word-interact-ice-cream/)
 * Mengzhen - [New Poetry](http://mx536.itp.io:1002/)
+* zahra - [RegEx in VisualStudioCode](https://wp.nyu.edu/zarakitp/a-to-z/)
 
