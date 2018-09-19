@@ -39,3 +39,4 @@
 * Jenna -- [Future-soothing, markov-generated fortunes](https://xujenna.github.io/a2z/wk1/index.html)
 * Hadar -- [Charles Bukowski](http://itp.hadarbentzur.com/a2z)
 * Ilana -- [How to make a Dada.io poem](https://ilanabonder.github.io/dada.io/index.html)
+* Chuyi -- [Jumbled Text Generator](https://romolazhang.github.io/a2z/week1/)
