@@ -33,3 +33,4 @@ In preparation for next week, add a link to an API or some data source (even jus
 * Hadar – [Bukowski Chrome extension](http://itp.hadarbentzur.com/a2z)
 * Jenna - [Markov Oracle](https://xujenna.github.io/a2z/wk2/index.html)
 * Joohyun - [Variation by Markov Chains](https://byjoohyunpark.github.io/a2z/week2/markov-chains/)
+* Assel - exploring regular expressions, which are used to denote regular languages. Tried to prove Kleene's theorem, looked at the proof, tried to understand its' "beauty". Used regex functions in R (i.e. grep, regexpr, sub, etc) for data wrangling
