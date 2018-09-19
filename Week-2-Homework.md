@@ -32,7 +32,7 @@ In preparation for next week, add a link to an API or some data source (even jus
 
 * From Chuyi: the Star Wars API (https://swapi.co/)
 
-* From Mengzhen: PoetryDB [API] (https://github.com/thundercomb/poetrydb/blob/master/README.md)
+* From Mengzhen: PoetryDB [API](https://github.com/thundercomb/poetrydb/blob/master/README.md)
 
 ## Add your name / link to your assignment below
 * Name - [Project Name](url)
