@@ -42,3 +42,4 @@ In preparation for next week, add a link to an API or some data source (even jus
 * zahra - [RegEx in VisualStudioCode](https://wp.nyu.edu/zarakitp/a-to-z/)
 * Shawn -[cut cut cut](https://xiaoma.space/a2z/week2)
 * James - [Word Replacer](https://github.com/pondjames007/A2Z/tree/master/hw2_regExp)
+* Itay - [Things Mash Up](https://a2zweek02.herokuapp.com/)
