@@ -30,6 +30,8 @@ In preparation for next week, add a link to an API or some data source (even jus
 
 * From Amena: API of curse words (https://www.npmjs.com/package/bad-words)
 
+* From Chuyi: the Star Wars API (https://swapi.co/)
+
 ## Add your name / link to your assignment below
 * Name - [Project Name](url)
 * Hadar – [Bukowski Chrome extension](http://itp.hadarbentzur.com/a2z)
