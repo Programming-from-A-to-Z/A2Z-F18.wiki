@@ -40,5 +40,5 @@ In preparation for next week, add a link to an API or some data source (even jus
 * Assel - exploring regular expressions, which are used to denote regular languages. Tried to prove Kleene's theorem, looked at the proof, tried to understand its' "beauty". Used regex functions in R (i.e. grep, regexpr, sub, etc) for data wrangling
 * Yuhao - [Show different tense](https://yuhaokosteven.github.io/a2z_hw2/) 
 * Yeonhee - [Another Story](http://yhl438.itp.io:8080/02_another_story.html)
-
+* Ella - [Ice Dream](https://ellacyt.github.io/ProgrammingAtoZ/word-interact-ice-cream/)
 
