@@ -31,3 +31,4 @@ In preparation for next week, add a link to an API or some data source (even jus
 ## Add your name / link to your assignment below
 * Name - [Project Name](url)
 * Hadar – [Bukowski Chrome extension](http://itp.hadarbentzur.com/a2z)
+* Jenna - [Markov Oracle](https://xujenna.github.io/a2z/wk2/index.html)
