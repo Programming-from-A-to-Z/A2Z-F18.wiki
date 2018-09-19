@@ -32,3 +32,4 @@ In preparation for next week, add a link to an API or some data source (even jus
 * Name - [Project Name](url)
 * Hadar – [Bukowski Chrome extension](http://itp.hadarbentzur.com/a2z)
 * Jenna - [Markov Oracle](https://xujenna.github.io/a2z/wk2/index.html)
+* Joohyun - [Variation by Markov Chains](https://byjoohyunpark.github.io/a2z/week2/markov-chains/)
