@@ -45,4 +45,4 @@ In preparation for next week, add a link to an API or some data source (even jus
 * Ella - [Ice Dream](https://ellacyt.github.io/ProgrammingAtoZ/word-interact-ice-cream/)
 * Mengzhen - [New Poetry](http://mx536.itp.io:1002/)
 * zahra - [RegEx in VisualStudioCode](https://wp.nyu.edu/zarakitp/a-to-z/)
-
+* Shawn -[cut cut cut](https://xiaoma.space/a2z/week2)
