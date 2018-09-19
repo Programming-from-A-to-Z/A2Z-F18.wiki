@@ -28,6 +28,8 @@ In preparation for next week, add a link to an API or some data source (even jus
 
 * From Chelsea: Urban dictionary [api](https://www.npmjs.com/package/urban-dictionary)
 
+* From Amena: API of curse words (https://www.npmjs.com/package/bad-words)
+
 ## Add your name / link to your assignment below
 * Name - [Project Name](url)
 * Hadar – [Bukowski Chrome extension](http://itp.hadarbentzur.com/a2z)
