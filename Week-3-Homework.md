@@ -7,6 +7,7 @@
     * Use a data source from [Corpora](https://github.com/dariusk/corpora) or some other API (NY Times, Wikipedia, etc.)
     * Use [Wordnik](http://developer.wordnik.com/) to lookup meta-data about a word.
     * Try using an API that we have not explored in class or in the examples!
+    * Collect data using a Google Form and load a CSV using `loadTable()` in p5 or connect to the Google Sheet directly with [tabletop.js](https://github.com/jsoma/tabletop). You can also use this incredibly convenient service [Sheetsu](https://sheetsu.com/), but it is not free / open source.
 
 I encourage you to think of creative interactions other than "submit text via a text box."  For example, what happens if you alter a user's text as they type?  What if you make DOM elements `contenteditable`?  What other experimental interactions can you invent?
 
