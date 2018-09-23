@@ -1,6 +1,6 @@
 ## Assignment
 
-1. Look through [Corpora](https://github.com/dariusk/corpora). This is a great repo to make your first open source contribution. As an option for the assignment [follow these instructions](https://github.com/Open-Source-Studio-at-ITP/Syllabus/blob/source/data-assignment.md) to submit a pull request.
+1. Look through [Corpora](https://github.com/dariusk/corpora). This is a great repo to make your first open source contribution. An optional assignment for this week is to [follow these instructions](https://github.com/Open-Source-Studio-at-ITP/Syllabus/blob/source/data-assignment.md) from Open Source Studio and submit a pull request.
 
 2. Use something "external" (other than p5.js) in a browser-based text experiment. Some ideas:
     * Use [RiTa.js](https://github.com/dhowe/RiTaJS) or [Compromise](https://github.com/spencermountain/compromise) to analyze and/or modify text.
