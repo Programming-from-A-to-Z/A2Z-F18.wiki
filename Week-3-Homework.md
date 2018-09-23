@@ -2,7 +2,7 @@
 
 1. Look through [Corpora](https://github.com/dariusk/corpora). This is a great repo to make your first open source contribution. As an option for the assignment [follow these instructions](https://github.com/Open-Source-Studio-at-ITP/Syllabus/blob/source/data-assignment.md) to submit a pull request.
 
-2. Use something "external" (other than p5.js) in a browser-based text experiment.  For example:
+2. Use something "external" (other than p5.js) in a browser-based text experiment. Some ideas:
     * Use [RiTa.js](https://github.com/dhowe/RiTaJS) or [Compromise](https://github.com/spencermountain/compromise) to analyze and/or modify text.
     * Use a data source from [Corpora](https://github.com/dariusk/corpora) or some other API (NY Times, Wikipedia, etc.)
     * Use [Wordnik](http://developer.wordnik.com/) to lookup meta-data about a word.
@@ -10,8 +10,9 @@
 
 I encourage you to think of creative interactions other than "submit text via a text box."  For example, what happens if you alter a user's text as they type?  What if you make DOM elements `contenteditable`?  What other experimental interactions can you invent?
 
-## Questions?
-* add your question here
+## In-class Examples
+* [fetch() and loadJSON() compared](https://editor.p5js.org/a2z/sketches/SyGq9ZlKQ)
+* [CORS Anywhere](https://editor.p5js.org/a2z/sketches/rkXLOfeFm)
 
 ## Add your name / link to your assignment below
 * Name - [Assignment](url) - comments
