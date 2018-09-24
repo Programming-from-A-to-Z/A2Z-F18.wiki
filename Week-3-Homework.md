@@ -2,7 +2,7 @@
 
 1. Look through [Corpora](https://github.com/dariusk/corpora). This is a great repo to make your first open source contribution. An optional assignment for this week is to [follow these instructions](https://github.com/Open-Source-Studio-at-ITP/Syllabus/blob/source/data-assignment.md) from Open Source Studio and submit a pull request.
 
-2. Use something "external" (other than p5.js) in a browser-based text experiment. Some ideas:
+2. Use something "external" (in addition to p5.js) in a browser-based text experiment. Some ideas:
     * Use [RiTa.js](https://github.com/dhowe/RiTaJS) or [Compromise](https://github.com/spencermountain/compromise) to analyze and/or modify text.
     * Use a data source from [Corpora](https://github.com/dariusk/corpora) or some other API (NY Times, Wikipedia, etc.)
     * Use [Wordnik](http://developer.wordnik.com/) to lookup meta-data about a word.
