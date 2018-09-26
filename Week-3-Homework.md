@@ -21,3 +21,4 @@ I encourage you to think of creative interactions other than "submit text via a 
 * Joohyun - [Near Earth Object](https://byjoohyunpark.github.io/a2z/week3/)
 * Shawn -[Dog Dog Dog](https://xiaoma.space/a2z/week3)
 * Chelsea - [rapFilter](http://cc5847.itp.io:6112/)
+* Ilana - [Emoji story](https://ilanabonder.github.io/emoji_story/)
