@@ -23,3 +23,4 @@ I encourage you to think of creative interactions other than "submit text via a 
 * Chelsea - [rapFilter](http://cc5847.itp.io:6112/)
 * Ilana - [Emoji story](https://ilanabonder.github.io/emoji_story/)
 * Zahra - [RiTa Experiment](https://editor.p5js.org/full/H1ik12DKQ)
+* Chuyi - [Translation/Re-creation of Poetry](https://romolazhang.github.io/a2z/week3)
