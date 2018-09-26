@@ -16,4 +16,4 @@ I encourage you to think of creative interactions other than "submit text via a 
 * [CORS Anywhere](https://editor.p5js.org/a2z/sketches/rkXLOfeFm)
 
 ## Add your name / link to your assignment below
-* Name - [Assignment](url) - comments
+* Yeonhee - [You've Got a Friend](http://yhl438.itp.io:8080/03_you_got_friend.html) - Created a faithful friend using Corpora.
