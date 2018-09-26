@@ -19,3 +19,4 @@ I encourage you to think of creative interactions other than "submit text via a 
 * Yeonhee - [You've Got a Friend](http://yhl438.itp.io:8080/03_you_got_friend.html) - Created a faithful friend using Corpora.
 * Jenna - [Revised Markov Oracle](https://xujenna.github.io/a2z/wk3/index.html)
 * Joohyun - [Near Earth Object](https://byjoohyunpark.github.io/a2z/week3/)
+* Shawn -[Dog Dog Dog](https://xiaoma.space/a2z/week3)
