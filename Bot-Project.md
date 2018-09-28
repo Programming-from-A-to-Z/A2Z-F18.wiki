@@ -1,6 +1,6 @@
 ## Bots! (Due Oct 10)
 
-Create a bot. For the purposes of this class, I'm defining a bot as "a computer program which conducts a conversation via auditory or textual methods." This can be applied very broadly, that conversation can be one-sided, two-sided, multi-sided, and it's optional whether there are humans involved at all! 
+Create a bot. For the purposes of this class, I'm defining a bot as "a computer program which conducts a conversation via auditory or textual methods." This can be applied very broadly, that conversation can be one-sided, two-sided, multi-sided, and it's optional whether there are humans involved at all! The recommended platform for the course is [Mastodon](https://en.wikipedia.org/wiki/Mastodon_(software)) but you are welcome to experiment with any social media platform, service, conversational interface, hardware, website, sms system, etc. as you see fit!
 
 ### Mastodon
 * [botsin.space](https://botsin.space)
@@ -14,14 +14,7 @@ Create a bot. For the purposes of this class, I'm defining a bot as "a computer 
 ### Text / Voice ChatBot
 * [RiveScript and p5.Speech Example Code](https://github.com/shiffman/A2Z-F18/tree/master/week4-chatbots)
 * [Dialog Flow API](https://dialogflow.com/)
-
-### Other ideas...?
-* YouTube bot
-* Conversational bot (Alexa, Google Home, AIY kit)
-* Instagram bot
-* Facebook bot
-* SMS bot
-* ...
+* [Additional Links and Resources](ChatBot-Resources)
 
 Using a blog, medium, or some other post, write up a short description of your experience making the bot.
 
