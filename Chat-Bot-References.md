@@ -1,6 +1,6 @@
 # Chat Bot References
 
-* [Shiffman ChatBot Slides](https://docs.google.com/presentation/d/1NCeg8WJnH2RFU-VTMpYCffPGHkFRDAoED4LwK6affvI/edit?usp=sharing)
+* [ChatBot Slides](https://docs.google.com/presentation/d/1NCeg8WJnH2RFU-VTMpYCffPGHkFRDAoED4LwK6affvI/edit?usp=sharing)
 * [Deep Learning for ChatBots](http://www.wildml.com/2016/04/deep-learning-for-chatbots-part-1-introduction/) -- helpful overview and history of chatbots
 
 ## RiveScript
