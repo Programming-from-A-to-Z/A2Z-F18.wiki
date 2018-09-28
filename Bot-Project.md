@@ -14,7 +14,7 @@ Create a bot. For the purposes of this class, I'm defining a bot as "a computer 
 ### Text / Voice ChatBot
 * [RiveScript and p5.Speech Example Code](https://github.com/shiffman/A2Z-F18/tree/master/week4-chatbots)
 * [Dialog Flow API](https://dialogflow.com/)
-* [Additional Links and Resources](ChatBot-Resources)
+* [Additional Links and Resources](Chat-Bot-References)
 
 Using a blog, medium, or some other post, write up a short description of your experience making the bot.
 
