@@ -6,6 +6,9 @@ Create a bot. For the purposes of this class, I'm defining a bot as "a computer 
 * [botsin.space](https://botsin.space)
 * [Example Code](https://github.com/shiffman/A2Z-F18/tree/master/week4-mastodon)
 * Video tutorials coming soon...
+* Mastdon.py (https://github.com/halcy/Mastodon.py) python module for Mastdon    
+  simple sample(https://github.com/sleepy-maker/simple_mastdon_bot)   
+
 
 ### Old Twitter Bot resources that may no longer work (but please feel free to try!)
 * [2017 Tutorials and Resources](https://github.com/shiffman/A2Z-F17/wiki/Twitter-Bot-References)
