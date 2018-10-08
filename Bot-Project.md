@@ -6,7 +6,7 @@ Create a bot. For the purposes of this class, I'm defining a bot as "a computer 
 * [botsin.space](https://botsin.space)
 * [social.itp.io](https://social.itp.io) (ask Seho the resident for invite links)
 * [Example Code](https://github.com/shiffman/A2Z-F18/tree/master/week4-mastodon)
-* [Mastodon Bot Video Tutorials](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6ZZEnMsZwvBqufFtO60vxie)
+* [Mastodon Bot Video Tutorials](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6byiVX7_Z1rclitVhMBmNFQ)
 * [Mastodon.py](https://github.com/halcy/Mastodon.py) python module for Mastdon -
  [sample code from @sleep-maker](https://github.com/sleepy-maker/simple_mastdon_bot) - [Getting credentials, step by step, by @aparrish](https://gist.github.com/aparrish/661fca5ce7b4882a8c6823db12d42d26)  
 
