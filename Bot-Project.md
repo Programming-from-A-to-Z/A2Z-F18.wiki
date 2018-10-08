@@ -7,8 +7,9 @@ Create a bot. For the purposes of this class, I'm defining a bot as "a computer 
 * [social.itp.io](https://social.itp.io) (ask Seho the resident for invite links)
 * [Example Code](https://github.com/shiffman/A2Z-F18/tree/master/week4-mastodon)
 * [Mastodon Bot Video Tutorials](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6byiVX7_Z1rclitVhMBmNFQ)
-* [Mastodon.py](https://github.com/halcy/Mastodon.py) python module for Mastdon -
+* [Mastodon.py](https://github.com/halcy/Mastodon.py) python module for Mastodon -
  [sample code from @sleep-maker](https://github.com/sleepy-maker/simple_mastdon_bot) - [Getting credentials, step by step, by @aparrish](https://gist.github.com/aparrish/661fca5ce7b4882a8c6823db12d42d26)  
+* [posting a status with the mastodon api via curl](https://seho.eccs.world/blog/posts/2018/10/mastodon-curl/)
 
 ### Old Twitter Bot resources that may no longer work (but please feel free to try!)
 * [2017 Tutorials and Resources](https://github.com/shiffman/A2Z-F17/wiki/Twitter-Bot-References)
