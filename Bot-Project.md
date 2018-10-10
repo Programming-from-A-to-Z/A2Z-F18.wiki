@@ -29,3 +29,4 @@ Using a blog, medium, or some other post, write up a short description of your e
 * Chengchao - [Reply Bot](https://www.botsin.space/web/accounts/75386), [Text Generator Bot](http://www.chengchao.tech/2018/10/09/text-generator-bot/)
 * Ella - [Gradient Bot](https://botsin.space/@ellarrr), [Gradient generated for you!](http://www.ellachung.tech/2018/10/09/midterm-gradient-bot/)
 * Yeonhee - [Sentimental Bot](https://botsin.space/@emobot), [A bot that detects the sentiment of your toot](http://www.yeonheelee.com/midterm-sentimental-bot/)
+* James - [Mastodon Bot but Twitter Trend](https://botsin.space/web/statuses/100867829944531807), [A bot that toot a Twitter trend tweet](https://github.com/pondjames007/A2Z/tree/master/hw4_mastodonBot)
