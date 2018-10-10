@@ -31,3 +31,4 @@ Using a blog, medium, or some other post, write up a short description of your e
 * Yeonhee - [Sentimental Bot](https://botsin.space/@emobot), [A bot that detects the sentiment of your toot](http://www.yeonheelee.com/midterm-sentimental-bot/)
 * James - [Mastodon Bot but Twitter Trend](https://botsin.space/web/statuses/100867829944531807), [A bot that toot a Twitter trend tweet](https://github.com/pondjames007/A2Z/tree/master/hw4_mastodonBot)
 * Zahra - [ Count Down Bot](https://botsin.space/@el), [Description](https://wp.nyu.edu/zarakitp/a-to-z/)
+* Itay - [http://blog.itayniv.com/category/programming-from-a-to-z/]
