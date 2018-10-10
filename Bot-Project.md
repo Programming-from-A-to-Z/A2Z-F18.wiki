@@ -27,4 +27,4 @@ Using a blog, medium, or some other post, write up a short description of your e
 * Chelsea - [What did Chelsea copy&paste](https://botsin.space/web/accounts/75378)
 * Shawn - [What did Shawn like](https://github.com/ShawnMa16/Instagram_Bot)
 * Chengchao - [Reply Bot](https://github.com/chengchaozz/Reply-Bot), [Text Generator Bot](http://www.chengchao.tech/2018/10/09/text-generator-bot/)
-* Ella - [What gradient did you generate](https://botsin.space/@ellarrr), [Gradient Bot](http://www.ellachung.tech/2018/10/09/midterm-gradient-bot/)
+* Ella - [Gradient Bot](https://botsin.space/@ellarrr), [Gradient generated for you!](http://www.ellachung.tech/2018/10/09/midterm-gradient-bot/)
