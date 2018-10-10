@@ -40,3 +40,4 @@ Using a blog, medium, or some other post, write up a short description of your e
 * Yu-Hao -
 * Joohyun - [Dali Bot](https://botsin.space/@Joohyun)
 * Amena - 
+* Hadar - [Print bot]( https://wp.nyu.edu/hadarbt/print-bot/)
