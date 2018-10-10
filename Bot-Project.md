@@ -26,6 +26,7 @@ Using a blog, medium, or some other post, write up a short description of your e
 * Shawn - [What did Shawn like](https://github.com/ShawnMa16/Instagram_Bot)
 * Yeonhee - [Sentimental Bot](https://botsin.space/@emobot), [A bot that detects the sentiment of your toot](http://www.yeonheelee.com/midterm-sentimental-bot/)
 * Chengchao - [Reply Bot](https://www.botsin.space/web/accounts/75386), [Text Generator Bot](http://www.chengchao.tech/2018/10/09/text-generator-bot/)
+* Ella - [Gradient Bot](https://botsin.space/@ellarrr), [Gradient generated for you!](http://www.ellachung.tech/2018/10/09/midterm-gradient-bot/)
 * Chelsea - [What did Chelsea copy&paste](https://botsin.space/web/accounts/75378)
 * Ilana -
 * Jenna - [Life Support Bot](http://www.xujenna.com/itp_blog/2018/10/09/hello-computer-w4-hw/)
@@ -36,7 +37,6 @@ Using a blog, medium, or some other post, write up a short description of your e
 * James - [Mastodon Bot but Twitter Trend](https://botsin.space/web/statuses/100867829944531807), [A bot that toot a Twitter trend tweet](https://github.com/pondjames007/A2Z/tree/master/hw4_mastodonBot)
 * Itay - [What's good bot](https://botsin.space/@itay_niv), [Blog post](http://blog.itayniv.com/category/programming-from-a-to-z/)
 * Zahra - [ Count Down Bot](https://botsin.space/@el), [Description](https://wp.nyu.edu/zarakitp/a-to-z/)
-* Ella - [Gradient Bot](https://botsin.space/@ellarrr), [Gradient generated for you!](http://www.ellachung.tech/2018/10/09/midterm-gradient-bot/)
 * Yu-Hao -
 * Joohyun - [Dali Bot](https://botsin.space/@Joohyun)
 * Amena - 
