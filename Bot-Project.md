@@ -23,20 +23,19 @@ Create a bot. For the purposes of this class, I'm defining a bot as "a computer 
 Using a blog, medium, or some other post, write up a short description of your experience making the bot.
 
 ## Links to your bot / blog post below
-* Name - [bot](url), [title of write-up](url)
-* Chelsea - [What did Chelsea copy&paste](https://botsin.space/web/accounts/75378)
 * Shawn - [What did Shawn like](https://github.com/ShawnMa16/Instagram_Bot)
-* Chengchao - [Reply Bot](https://www.botsin.space/web/accounts/75386), [Text Generator Bot](http://www.chengchao.tech/2018/10/09/text-generator-bot/)
-* Ella - [Gradient Bot](https://botsin.space/@ellarrr), [Gradient generated for you!](http://www.ellachung.tech/2018/10/09/midterm-gradient-bot/)
 * Yeonhee - [Sentimental Bot](https://botsin.space/@emobot), [A bot that detects the sentiment of your toot](http://www.yeonheelee.com/midterm-sentimental-bot/)
-* James - [Mastodon Bot but Twitter Trend](https://botsin.space/web/statuses/100867829944531807), [A bot that toot a Twitter trend tweet](https://github.com/pondjames007/A2Z/tree/master/hw4_mastodonBot)
-* Zahra - [ Count Down Bot](https://botsin.space/@el), [Description](https://wp.nyu.edu/zarakitp/a-to-z/)
-* Itay - [What's good bot](https://botsin.space/@itay_niv), [Blog post](http://blog.itayniv.com/category/programming-from-a-to-z/)
+* Chengchao - [Reply Bot](https://www.botsin.space/web/accounts/75386), [Text Generator Bot](http://www.chengchao.tech/2018/10/09/text-generator-bot/)
+* Chelsea - [What did Chelsea copy&paste](https://botsin.space/web/accounts/75378)
+* Ilana -
 * Jenna - [Life Support Bot](http://www.xujenna.com/itp_blog/2018/10/09/hello-computer-w4-hw/)
-* Assel - 
+* Mengzhen -
 * Chuyi -
-* Hadar - 
-* Ilana - 
+* Assel -
+* Hadar -
+* James - [Mastodon Bot but Twitter Trend](https://botsin.space/web/statuses/100867829944531807), [A bot that toot a Twitter trend tweet](https://github.com/pondjames007/A2Z/tree/master/hw4_mastodonBot)
+* Itay - [What's good bot](https://botsin.space/@itay_niv), [Blog post](http://blog.itayniv.com/category/programming-from-a-to-z/)
+* Zahra - [ Count Down Bot](https://botsin.space/@el), [Description](https://wp.nyu.edu/zarakitp/a-to-z/)
+* Ella - [Gradient Bot](https://botsin.space/@ellarrr), [Gradient generated for you!](http://www.ellachung.tech/2018/10/09/midterm-gradient-bot/)
+* Yu-Hao -
 * Joohyun
-* Mengzhen - 
-* Yu-Hao - 
