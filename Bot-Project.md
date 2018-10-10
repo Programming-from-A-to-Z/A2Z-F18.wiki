@@ -38,5 +38,5 @@ Using a blog, medium, or some other post, write up a short description of your e
 * Zahra - [ Count Down Bot](https://botsin.space/@el), [Description](https://wp.nyu.edu/zarakitp/a-to-z/)
 * Ella - [Gradient Bot](https://botsin.space/@ellarrr), [Gradient generated for you!](http://www.ellachung.tech/2018/10/09/midterm-gradient-bot/)
 * Yu-Hao -
-* Joohyun -
+* Joohyun - [Salvador Dali Bot](https://botsin.space/@Joohyun)
 * Amena - 
