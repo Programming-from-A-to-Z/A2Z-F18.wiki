@@ -32,7 +32,7 @@ Using a blog, medium, or some other post, write up a short description of your e
 * Mengzhen -
 * Chuyi - [NYC Foodie Bot](https://botsin.space/@ro) | [Post](https://medium.com/@romolazhang/nyc-foodie-bot-project-9b99a21ed82f)
 * Assel -
-* Hadar -
+* Hadar - [Print bot]( https://wp.nyu.edu/hadarbt/print-bot/)
 * James - [Mastodon Bot but Twitter Trend](https://botsin.space/web/statuses/100867829944531807), [A bot that toot a Twitter trend tweet](https://github.com/pondjames007/A2Z/tree/master/hw4_mastodonBot)
 * Itay - [What's good bot](https://botsin.space/@itay_niv), [Blog post](http://blog.itayniv.com/category/programming-from-a-to-z/)
 * Zahra - [ Count Down Bot](https://botsin.space/@el), [Description](https://wp.nyu.edu/zarakitp/a-to-z/)
@@ -40,4 +40,3 @@ Using a blog, medium, or some other post, write up a short description of your e
 * Yu-Hao -
 * Joohyun - [Dali Bot](https://botsin.space/@Joohyun)
 * Amena - 
-* Hadar - [Print bot]( https://wp.nyu.edu/hadarbt/print-bot/)
