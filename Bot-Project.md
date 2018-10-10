@@ -30,7 +30,7 @@ Using a blog, medium, or some other post, write up a short description of your e
 * Ilana -
 * Jenna - [Life Support Bot](http://www.xujenna.com/itp_blog/2018/10/09/hello-computer-w4-hw/)
 * Mengzhen -
-* Chuyi -
+* Chuyi - [NYC Foodie Bot](https://botsin.space/@ro) | [Post](https://medium.com/@romolazhang/nyc-foodie-bot-project-9b99a21ed82f)
 * Assel -
 * Hadar -
 * James - [Mastodon Bot but Twitter Trend](https://botsin.space/web/statuses/100867829944531807), [A bot that toot a Twitter trend tweet](https://github.com/pondjames007/A2Z/tree/master/hw4_mastodonBot)
