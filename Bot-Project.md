@@ -32,4 +32,4 @@ Using a blog, medium, or some other post, write up a short description of your e
 * James - [Mastodon Bot but Twitter Trend](https://botsin.space/web/statuses/100867829944531807), [A bot that toot a Twitter trend tweet](https://github.com/pondjames007/A2Z/tree/master/hw4_mastodonBot)
 * Zahra - [ Count Down Bot](https://botsin.space/@el), [Description](https://wp.nyu.edu/zarakitp/a-to-z/)
 * Itay - [What's good bot](https://botsin.space/@itay_niv), [Blog post](http://blog.itayniv.com/category/programming-from-a-to-z/)
-
+* Jenna - [Life Support Bot](http://www.xujenna.com/itp_blog/2018/10/09/hello-computer-w4-hw/)
