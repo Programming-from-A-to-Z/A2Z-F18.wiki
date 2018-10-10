@@ -26,3 +26,4 @@ Using a blog, medium, or some other post, write up a short description of your e
 * Name - [bot](url), [title of write-up](url)
 * Chelsea - [What did Chelsea copy&paste](https://botsin.space/web/accounts/75378)
 * Shawn - [What did Shawn like](https://github.com/ShawnMa16/Instagram_Bot)
+* Chengchao - [Reply Bot](https://github.com/chengchaozz/Reply-Bot), [Text Generator Bot](http://www.chengchao.tech/2018/10/09/text-generator-bot/)
