@@ -31,12 +31,12 @@ Using a blog, medium, or some other post, write up a short description of your e
 * Ilana -
 * Jenna - [Life Support Bot](http://www.xujenna.com/itp_blog/2018/10/09/hello-computer-w4-hw/)
 * Mengzhen - [Nako Bot](https://github.com/mengzhenxiao/a2z/tree/master/midterm)
-* Chuyi - [NYC Foodie Bot](https://botsin.space/@ro) | [Post](https://medium.com/@romolazhang/nyc-foodie-bot-project-9b99a21ed82f)
-* Assel -
 * Hadar - [Print bot]( https://wp.nyu.edu/hadarbt/print-bot/)
 * James - [Mastodon Bot but Twitter Trend](https://botsin.space/web/statuses/100867829944531807), [A bot that toot a Twitter trend tweet](https://github.com/pondjames007/A2Z/tree/master/hw4_mastodonBot)
 * Itay - [What's good bot](https://botsin.space/@itay_niv), [Blog post](http://blog.itayniv.com/category/programming-from-a-to-z/)
-* Zahra - [ Count Down Bot](https://botsin.space/@el), [Description](https://wp.nyu.edu/zarakitp/a-to-z/)
 * Yu-Hao - [Remember ITP Student's Name!](https://github.com/yuhaokosteven/mida2z)
 * Joohyun - [Dali Bot](https://botsin.space/@Joohyun)
+* Zahra - [Count Down Bot](https://botsin.space/@el), [Description](https://wp.nyu.edu/zarakitp/a-to-z/)
+* Chuyi - [NYC Foodie Bot](https://botsin.space/@ro) | [Post](https://medium.com/@romolazhang/nyc-foodie-bot-project-9b99a21ed82f)
+* Assel -
 * Amena - 
