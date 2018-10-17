@@ -3,6 +3,7 @@
 * [Week 2](Week-2-Homework)
 * [Week 3](Week-3-Homework)
 * [Bot Project](Bot-Project)
+* [Week 7](Week-7-Homework)
 
 ## Other pages
 * [Project inspiration / references](References)
