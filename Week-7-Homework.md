@@ -16,7 +16,7 @@ Some additional ideas:
 Invent your own grammar and generate text.  [There](http://www.cs.utsa.edu/~wagner/CS3723/grammar/examples2.html) [are](http://cs.union.edu/~striegnk/courses/nlp-with-prolog/html/node37.html) [lots](http://marvin.cs.uidaho.edu/Teaching/CS445/grammar.html) of [example grammars](http://matt.might.net/articles/grammars-bnf-ebnf/) you can find online, though you may have to 
 reformat them to be the grammar syntax depending on which example you use.
 
-Feel free to use [Tracery](http://tracery.io/) or even try Allison Parrish's new [Seaduck](https://github.com/aparrish/seaduck). And there is of course my [p5 only examples(https://github.com/shiffman/A2Z-F18/tree/master/week7-cfg) as well.
+Feel free to use [Tracery](http://tracery.io/) or even try Allison Parrish's new [Seaduck](https://github.com/aparrish/seaduck). And there is of course my [p5 only examples](https://github.com/shiffman/A2Z-F18/tree/master/week7-cfg) as well.
 
 Getting results from a context-free-grammar can be tricky. Something short and sweet, highly structured ideas may work well. For example.* A coffee drink order generator.
 * An apology generator.
