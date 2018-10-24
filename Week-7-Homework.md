@@ -31,4 +31,4 @@ Some other ideas:
 ## Name and URL
 * Yeonhee - [Sound of Marcov](http://yhl438.itp.io:8080/04_sound_of_marcov.html)
 * Zahra - [Song Title Generator](https://wp.nyu.edu/zarakitp/a-to-z/)
-*
+* Joohyun - [The 2094 Fortune 500 candidate](https://byjoohyunpark.github.io/a2z/week7/)
