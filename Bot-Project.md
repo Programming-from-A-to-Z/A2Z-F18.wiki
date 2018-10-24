@@ -38,5 +38,5 @@ Using a blog, medium, or some other post, write up a short description of your e
 * Joohyun - [Dali Bot](https://botsin.space/@Joohyun)
 * Zahra - [Countdown Bot replies](https://botsin.space/@el), [Description](https://wp.nyu.edu/zarakitp/a-to-z/)
 * Chuyi - [NYC Foodie Bot](https://botsin.space/@ro) | [Post](https://medium.com/@romolazhang/nyc-foodie-bot-project-9b99a21ed82f)
-* Assel -
+* Assel - [new lyrics every day](https://github.com/xoxoaseka/mastodonBots/tree/master/lyricsBot)
 * Amena - 
