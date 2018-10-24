@@ -33,3 +33,4 @@ Some other ideas:
 * Zahra - [Song Title Generator](https://wp.nyu.edu/zarakitp/a-to-z/)
 * Joohyun - [The 2094 Fortune 500 candidate](https://byjoohyunpark.github.io/a2z/week7/)
 * James - [Question Generator from Yahoo Answer](https://github.com/pondjames007/A2Z/blob/master/hw5_markovYahoo/hw5_markovYahooAnswer.ipynb)
+* Assel - [new lyrics every day](https://github.com/xoxoaseka/mastodonBots/tree/master/lyricsBot)
