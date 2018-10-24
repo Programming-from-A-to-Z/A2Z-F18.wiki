@@ -37,3 +37,5 @@ Some other ideas:
 * Mengzhen - [Final Project Proposal Generator](https://mengzhenitpblog.wordpress.com/2018/10/24/programming-from-a-to-z-07/)
 * Hadar - [Barthelme & RiTa.js (and a little bit of Daniil Kharms)](https://github.com/Hbentzur/barthelme-and-rita)
 * Chuyi - [Dish Name Generator](https://romolazhang.github.io/a2z/week7)
+
+* Itay - [Favorite Things markov](https://markovthings.herokuapp.com/)
