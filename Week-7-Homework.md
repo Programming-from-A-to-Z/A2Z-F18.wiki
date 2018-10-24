@@ -35,3 +35,5 @@ Some other ideas:
 * James - [Question Generator from Yahoo Answer](https://github.com/pondjames007/A2Z/blob/master/hw5_markovYahoo/hw5_markovYahooAnswer.ipynb)
 * Assel - [new lyrics every day](https://github.com/xoxoaseka/mastodonBots/tree/master/lyricsBot)
 * Mengzhen - [Final Project Proposal Generator](https://mengzhenitpblog.wordpress.com/2018/10/24/programming-from-a-to-z-07/)
+* Hadar - [Barthelme & RiTa.js (and a little bit of Daniil Kharms)](https://github.com/Hbentzur/barthelme-and-rita)
+
