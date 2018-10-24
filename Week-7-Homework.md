@@ -29,6 +29,6 @@ Some other ideas:
 * Build a grammar based on a source text [as demonstrated here](https://shiffman.github.io/A2Z-F17/week7-cfg/04_cfg_generate_grammar/) — [source code](https://github.com/shiffman/A2Z-F17/tree/master/week7-cfg/04_cfg_generate_grammar).  
 
 ## Name and URL
-* Yeonhee - [Sound of Marcov](http://yhl438.itp.io:8080/04_sound_of_macov.html)
+* Yeonhee - [Sound of Marcov](http://yhl438.itp.io:8080/04_sound_of_marcov.html)
 *
 *
