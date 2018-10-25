@@ -1,18 +1,17 @@
 # Machine Learning: RNN and Word2Vec
-
-It is not required to write any new code for this assignment. You can simply run one or more of the examples and document your results. 
+It is not required to write any new code for this assignment. You can simply run one or more of the examples and document your results in a blog post.
 
 * [Resources and examples for RNN](https://github.com/shiffman/A2Z-F18/tree/master/week8-charRNN)
 * [Resources and examples for Word2Vec](https://github.com/shiffman/A2Z-F18/tree/master/week8-word2vec)
+
+## RNN Ideas
+* Can you train a model off of text from one of last week's examples or assignments? Compare and contrast the results.
+* Consider altering the interaction of the generator. Can you invent ways that the user can collaborate with the generator writing?
 
 ## Word2Vec Ideas
 * Compute the average vector for a block of text (sentence, paragraph, longer text). Then display the words closest to that average vector. Is this a way to do generate a keyword or tag for an article?
 * Experiment with poetry generation using word vectors and average sentence vectors as in [Allison Parrish's tutorial](https://gist.github.com/aparrish/2f562e3737544cf29aaf1af30362f469).
 * Try generating word vectors by training off of your own data with these instructions: https://github.com/ml5js/training-word2vec
-
-## RNN Ideas
-* Can you train a model off of text from one of last week's examples or assignments? Compare and contrast the results.
-* Consider altering the interaction of the generator. Can you invent ways that the user can collaborate with the generator writing?
 
 ## Name and URL
 
