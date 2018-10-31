@@ -15,3 +15,4 @@ It is not required to write any new code for this assignment. You can simply run
 
 ## Name and URL
 * Jenna Xu: [mood predictor](http://xujenna.com/speakmemory/)
+* Yeonhee Lee - [Critics](http://yhl438.itp.io:8080/05_critics.html)
