@@ -14,4 +14,4 @@ It is not required to write any new code for this assignment. You can simply run
 * Try training a word vector model with your own data, [see instructions](https://github.com/ml5js/training-word2vec).
 
 ## Name and URL
-
+Jenna Xu -- [http://xujenna.com/speakmemory/](Mood Predictor)
