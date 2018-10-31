@@ -9,6 +9,7 @@ It is not required to write any new code for this assignment. You can simply run
 * Consider altering the interaction of the generator. Can you invent ways for a writer to collaborate with the generator?
 
 ## Word2Vec Ideas
+* Find words along the path between two words using `average()`.
 * Compute the average vector for a block of text (sentence, paragraph, longer text). Then display the words closest to that average vector. Is this a way to do generate a keyword or tag for an article?
 * Experiment with poetry generation using word vectors and average sentence vectors as in [Allison Parrish's tutorial](https://gist.github.com/aparrish/2f562e3737544cf29aaf1af30362f469).
 * Try training a word vector model with your own data, [see instructions](https://github.com/ml5js/training-word2vec).
