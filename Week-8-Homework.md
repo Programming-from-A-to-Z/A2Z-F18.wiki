@@ -20,4 +20,4 @@ It is not required to write any new code for this assignment. You can simply run
 * Mengzhen - [Taylor's Next Song](http://mx536.itp.io:1005/)
 * Shawn - [ELIZA](https://repl.it/repls/DarkmagentaExcitableFolders) - [Chinese Poems Generator](https://xiaoma.space/a2z/charNN)
 * Zahra - [Blog post](https://wp.nyu.edu/zarakitp/a-to-z/)
-* Itay - [Storyteller](https://a2zstoryteller.herokuapp.com/)
+* Itay - [Storyteller](https://a2zstoryteller.herokuapp.com/) - Creating a short story with a neural network trained on children stories.
