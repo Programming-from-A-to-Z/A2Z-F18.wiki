@@ -32,7 +32,7 @@ Plan to present your idea in ~2-3 minutes leaving about 5 minutes for discussion
 * James
 * Mengzhen
 * Joohyun
-* Jenna
+* Itay
 * Zahra
 * Shawn
 * Chengchao
@@ -43,7 +43,7 @@ Plan to present your idea in ~2-3 minutes leaving about 5 minutes for discussion
 * Assel
 * Hadar
 * Ella
-* Itay
+* Jenna
 * Chelsea
 * Chuyi
 
