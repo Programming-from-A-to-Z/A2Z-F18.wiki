@@ -27,7 +27,7 @@ Put together final project proposal. It's up to you to best present your idea, b
 Plan to present your idea in ~2-3 minutes leaving about 5 minutes for discussion.
 
 ### Nov 14
-* Yeonhee
+* Yeonhee - [Final Project Proposal](http://www.yeonheelee.com/final-idea/)
 * James
 * Mengzhen
 * Joohyun
