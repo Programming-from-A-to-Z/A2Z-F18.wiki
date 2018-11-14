@@ -29,7 +29,7 @@ Plan to present your idea in ~2-3 minutes leaving about 5 minutes for discussion
 ### Nov 14
 * Yeonhee - [Final Project Proposal](http://www.yeonheelee.com/final-idea/)
 * James
-* Mengzhen
+* Mengzhen - [Final Project Proposal](https://docs.google.com/presentation/d/1GAlhxWXw9Ai8o3ozrE0zGCi_X6fmCEjsSNtS4zLq98k/edit?usp=sharing)
 * Joohyun
 * Itay
 * Shawn
