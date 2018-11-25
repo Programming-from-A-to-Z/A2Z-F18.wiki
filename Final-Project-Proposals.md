@@ -31,7 +31,7 @@ Plan to present your idea in ~2-3 minutes leaving about 5 minutes for discussion
 * James
 * Mengzhen - [Final Project Proposal](https://docs.google.com/presentation/d/1GAlhxWXw9Ai8o3ozrE0zGCi_X6fmCEjsSNtS4zLq98k/edit?usp=sharing)
 * Joohyun
-* Itay
+* Itay - [Final Project Proposal](https://github.com/itayniv/a2z_final/)
 * Shawn
 * Chengchao
 
