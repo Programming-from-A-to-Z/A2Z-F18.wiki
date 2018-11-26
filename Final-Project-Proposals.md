@@ -43,7 +43,7 @@ Plan to present your idea in ~2-3 minutes leaving about 5 minutes for discussion
 * Assel
 * Hadar
 * Ella
-* Jenna
+* Jenna - [Final Project Proposal] (http://www.xujenna.com/itp_blog/2018/11/26/final-project-proposal/)
 * Chelsea
 * Chuyi
 
