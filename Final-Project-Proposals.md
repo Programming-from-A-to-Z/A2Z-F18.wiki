@@ -36,7 +36,7 @@ Plan to present your idea in ~2-3 minutes leaving about 5 minutes for discussion
 * Chengchao
 
 ### Nov 28
-* Yu-Hao
+* Yu-Hao - [Final Project Proposal](http://www.yuhaoko.com/2018/11/28/final-project-proposal/)
 * Zahra - [Final Project Proposal](https://wp.nyu.edu/zarakitp/a-to-z/)
 * Ilana
 * Amena
