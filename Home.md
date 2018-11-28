@@ -6,6 +6,8 @@
 * [Week 7](Week-7-Homework)
 * [Week 8](Week-8-Homework)
 * [Final Project Proposals](Final-Project-Proposals)
+* [User Testing](User-Testing)
+* [Final Projects](Final-Projects)
 
 ## Other pages
 * [Project inspiration / references](References)
