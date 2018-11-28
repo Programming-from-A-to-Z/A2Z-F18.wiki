@@ -37,7 +37,7 @@ Plan to present your idea in ~2-3 minutes leaving about 5 minutes for discussion
 
 ### Nov 28
 * Yu-Hao
-* Zahra
+* Zahra - [Final Project Proposal](https://wp.nyu.edu/zarakitp/a-to-z/)
 * Ilana
 * Amena
 * Assel
