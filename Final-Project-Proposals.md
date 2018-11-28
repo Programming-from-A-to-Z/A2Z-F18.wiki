@@ -40,10 +40,9 @@ Plan to present your idea in ~2-3 minutes leaving about 5 minutes for discussion
 * Zahra - [Final Project Proposal](https://wp.nyu.edu/zarakitp/a-to-z/)
 * Ilana
 * Amena
-* Assel
+* Assel - [Final Project Proposal](https://github.com/xoxoaseka/ssn/blob/master/AtoZpropozal.pdf)
 * Hadar
 * Ella
 * Jenna - [Final Project Proposal](http://www.xujenna.com/itp_blog/2018/11/26/final-project-proposal/)
 * Chelsea
 * Chuyi
-
