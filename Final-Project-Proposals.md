@@ -44,5 +44,5 @@ Plan to present your idea in ~2-3 minutes leaving about 5 minutes for discussion
 * Hadar - [Here it is](https://docs.google.com/presentation/d/1qR2QgTUhTw-am87LGTvRsq4-oZ5NkTniBp1vTRo8FG4/edit?usp=sharing)
 * Ella -[Final Project Proposal](https://docs.google.com/presentation/d/1a8G1cK8GawuVtidav_c6vAnlxA2JzEI9wnZ-6nwdfO4/edit?usp=sharing)
 * Jenna - [Final Project Proposal](http://www.xujenna.com/itp_blog/2018/11/26/final-project-proposal/)
-* Chelsea
+* Chelsea - [Final project proposal](https://docs.google.com/presentation/d/1Pl6Ijs8JNRAAbEQCyVRQGK4olSfsvPEpeK9Hs1GqWhY/edit?usp=sharing)
 * Chuyi - [Final Project Proposal](https://docs.google.com/presentation/d/1sFQdGlKyTExKfEl1f8iIn8O6mAzgAndRX4oMQyCbHsY/edit?usp=sharing)
