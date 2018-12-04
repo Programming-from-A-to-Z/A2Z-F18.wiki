@@ -1,4 +1,5 @@
-* Final project presentations are **Wednesday, December 12th**. In class presentations will be approximately 6-7 minutes each, I will be strict about the time to keep everything fair. 
+## Guidelines
+* Final project presentations are **Wednesday, December 12th**. In class presentations will be approximately 7 minutes each (plus 1 minute of transition). I will be using a timer. I suggest presenting in 4-5 minutes to leave time for questions and comments.
 * Please post your final project documentation to a web page (blog post is fine) and link next to your name below. This is due **Friday, December 14**.
 * It's up to you to figure out how to best document your project, here are some loose guidelines if you aren't sure what to include.
     * Title
@@ -7,9 +8,24 @@
     * References: links to related projects, code samples, etc.
     * Source code (please cite your sources in the code comments)
 
-### Schedule and links
-* This is the arbitrary randomized order, please shuffle your names as you wish.
-* If you are presenting outside of room 15, please indicate below.
-
-## Final Project Documentation
-* TBA
+## Schedule and Documentation
+This is the arbitrary randomized order, please shuffle your names as you wish. If you are presenting outside of room 15, please indicate below.
+* 12:10 - Welcome!
+* 12:15 - Zahra
+* 12:22 - James
+* 12:30 - Chengchao
+* 12:37 - Hadar
+* 12:45 - Chelsea
+* 12:52 - Jenna
+* 1:00 - Assel
+* 1:07 - Joohyun
+* 1:15 - Yeonhee
+### BREAK
+* 1:40 - Shawn
+* 1:47 - Itay
+* 1:55 - Ilana
+* 2:02 - Ella
+* 2:10 - Yu-Hao
+* 2:17 - Amena
+* 2:25 - Chuyi
+* 2:32 - Mengzhen
