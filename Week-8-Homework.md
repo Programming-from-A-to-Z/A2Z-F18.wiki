@@ -19,7 +19,7 @@ It is not required to write any new code for this assignment. You can simply run
 * Yeonhee Lee - [Critics](http://yhl438.itp.io:8080/05_critics.html)
 * Mengzhen - [Taylor's Next Song](http://mx536.itp.io:1005/)
 * Shawn - [ELIZA](https://repl.it/repls/DarkmagentaExcitableFolders) - [Chinese Poems Generator](https://xiaoma.space/a2z/charNN)
-* Zahra - [Blog post](https://wp.nyu.edu/zarakitp/a-to-z/)
+* Zahra - [LSTM Text Generation](https://youtu.be/r49b9K2MP_Q)
 * Itay - [Storyteller](https://a2zstoryteller.herokuapp.com/) - Creating a short story with a neural network trained on children stories.
 * Chuyi - [Portfolio Website Generator](https://romolazhang.github.io/a2z/week8/)
 * James - [Headline Generator](https://github.com/pondjames007/A2Z/tree/master/hw6_lstmHeadline)
