@@ -40,7 +40,7 @@ Plan to present your idea in ~2-3 minutes leaving about 5 minutes for discussion
 * Zahra - [Final Project Proposal](https://wp.nyu.edu/zarakitp/a-to-z/)
 * Ilana - [Final Project Proposal](http://www.bonder.tech/2018/10/25/the-itp-assistant/)
 * Amena - [Final Project Proposal](https://docs.google.com/presentation/d/13M1v0IxeJflA-7HthEFyy5-q7JdoYTOYz_z1SttR7Zo/edit?usp=sharing)
-* Assel - [Final Project Proposal](https://github.com/xoxoaseka/ssn/blob/master/AtoZpropozal.pdf)
+* Assel - [Final Project Proposal](https://github.com/xoxoaseka/ssn/blob/master/AtoZpropozal.pdf) [Final project](https://github.com/xoxoaseka/ssn)
 * Hadar - [Here it is](https://docs.google.com/presentation/d/1qR2QgTUhTw-am87LGTvRsq4-oZ5NkTniBp1vTRo8FG4/edit?usp=sharing)
 * Ella -[Final Project Proposal](https://docs.google.com/presentation/d/1a8G1cK8GawuVtidav_c6vAnlxA2JzEI9wnZ-6nwdfO4/edit?usp=sharing)
 * Jenna - [Final Project Proposal](http://www.xujenna.com/itp_blog/2018/11/26/final-project-proposal/)
