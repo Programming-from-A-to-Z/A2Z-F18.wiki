@@ -28,4 +28,4 @@ This is the arbitrary randomized order, please shuffle your names as you wish. I
 * 2:10 - Yu-Hao
 * 2:17 - Amena
 * 2:25 - Chuyi
-* 2:32 - Mengzhen
+* 2:32 - Mengzhen [Final Project](https://mengzhenitpblog.wordpress.com/2018/12/03/a2z-final/)
