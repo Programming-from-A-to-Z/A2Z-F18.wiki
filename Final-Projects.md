@@ -22,7 +22,7 @@ This is the arbitrary randomized order, please shuffle your names as you wish. I
 * 1:15 - Yeonhee
 ### BREAK
 * 1:40 - Shawn
-* 1:47 - Itay
+* 1:47 - Itay [Final Project](http://letsreadastory.itayniv.com) and [blog post](https://medium.com/@itayniv/lets-read-a-story-a-study-on-storytelling-for-children-using-machine-learning-tools-1b631bbbffac)
 * 1:55 - Ilana
 * 2:02 - Ella - [Final Project](http://www.ellachung.tech/2018/12/14/privacy-policy-summarizer/)
 * 2:10 - Yu-Hao
