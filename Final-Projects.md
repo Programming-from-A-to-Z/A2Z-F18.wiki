@@ -18,7 +18,7 @@ This is the arbitrary randomized order, please shuffle your names as you wish. I
 * 12:45 - Chelsea
 * 12:52 - Jenna
 * 1:00 - Assel
-* 1:07 - Joohyun - [Cosmic Forest](https://cosmicforest.parkjoohyun.com/) / [Documentation](https://www.parkjoohyun.com/Cosmic-Forest.html)
+* 1:07 - Joohyun - [Final Project: Hackers](https://hackers.parkjoohyun.com/)
 * 1:15 - Yeonhee
 ### BREAK
 * 1:40 - Shawn
