@@ -15,7 +15,7 @@ This is the arbitrary randomized order, please shuffle your names as you wish. I
 * 12:22 - James - [Final Project](https://github.com/pondjames007/A2Z/tree/master/final_lostInTrans)
 * 12:30 - Chengchao - [Final Project](http://www.chengchao.tech/2018/12/15/a2z-final-fake-news-generator/)
 * 12:37 - Hadar
-* 12:45 - Chelsea
+* 12:45 - Chelsea - [MicroButMany](http://cc5847.itp.io:1225/) [documentation](https://chelseachenchen.com/2019/01/02/1550/) [github](https://github.com/ChelseaChenC/A2Z-Homework/tree/master/MicroButMany)
 * 12:52 - Jenna - [How New York Are You?](http://www.xujenna.com/itp_blog/2018/12/14/how-new-york-are-you-documentation/)
 * 1:00 - Assel
 * 1:07 - Joohyun - [Final Project: Hackers](https://hackers.parkjoohyun.com/) / [post](https://www.parkjoohyun.com/Hackers.html)
