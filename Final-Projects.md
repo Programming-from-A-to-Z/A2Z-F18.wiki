@@ -11,7 +11,7 @@
 ## Schedule and Documentation
 This is the arbitrary randomized order, please shuffle your names as you wish. If you are presenting outside of room 15, please indicate below.
 * 12:10 - Welcome!
-* 12:15 - Zahra - [Final Project](https://wp.nyu.edu/zarakitp/a-to-z/)
+* 12:15 - Zahra - [Final Project](https://zarak5.github.io/project/)and[Blog Post](https://wp.nyu.edu/zarakitp/a-to-z/)
 * 12:22 - James - [Final Project](https://github.com/pondjames007/A2Z/tree/master/final_lostInTrans)
 * 12:30 - Chengchao - [Final Project](http://www.chengchao.tech/2018/12/15/a2z-final-fake-news-generator/)
 * 12:37 - Hadar
